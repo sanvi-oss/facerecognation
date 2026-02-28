@@ -1,0 +1,15 @@
+# Face Detection and Recognition System Requirements
+# Python 3.8+ recommended
+
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# For data storage
+pandas>=2.0.0
+
+# For web interface
+flask>=2.3.0
+
+# Pre-trained models will be downloaded automatically
+# No additional installation needed
